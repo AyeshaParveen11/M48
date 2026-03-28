@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-27T11:18:00 IST" name="Suite" finished-at="2026-03-27T11:18:00 IST" duration-ms="227">
+    <groups>
+      <group name="regression">
+        <method signature="DemoTest.Dhurandar()[pri:0, instance:Practice.DemoTest@4218d6a3]" name="Dhurandar" class="Practice.DemoTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="Demo1Test.KGFTest()[pri:0, instance:Practice.Demo1Test@3e694b3f]" name="KGFTest" class="Practice.Demo1Test"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-27T11:18:00 IST" name="Test" finished-at="2026-03-27T11:18:00 IST" duration-ms="227">
+      <class name="Practice.DemoTest">
+        <test-method signature="Dhurandar()[pri:0, instance:Practice.DemoTest@4218d6a3]" started-at="2026-03-27T11:18:00 IST" name="Dhurandar" finished-at="2026-03-27T11:18:00 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Dhurandar -->
+      </class> <!-- Practice.DemoTest -->
+      <class name="Practice.Demo1Test">
+        <test-method signature="KGFTest()[pri:0, instance:Practice.Demo1Test@3e694b3f]" started-at="2026-03-27T11:18:00 IST" name="KGFTest" finished-at="2026-03-27T11:18:00 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KGFTest -->
+      </class> <!-- Practice.Demo1Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
