@@ -8,6 +8,7 @@ public class Demo1Test {
 	public void KGFTest()
 	{
 		System.out.println("YASH");
+		System.out.println("aditya");
 	}
 	
 }
